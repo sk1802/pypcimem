@@ -1,0 +1,15 @@
+# No external dependencies for core functionality
+# The following are development/optional dependencies
+
+# For building and packaging
+build>=0.10.0
+twine>=4.0.0
+
+# For testing (optional)
+pytest>=7.0
+pytest-cov>=4.0
+
+# For linting/formatting (optional)
+pylint>=2.15
+black>=22.0
+mypy>=0.990
